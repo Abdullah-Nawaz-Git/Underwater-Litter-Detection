@@ -179,3 +179,11 @@ cython_debug/
 #  refer to https://docs.cursor.com/context/ignore-files
 .cursorignore
 .cursorindexingignore
+
+# Local datasets, detector weights, experiment outputs and caches
+/data/
+/weights/
+/runs/
+/analysis/
+/.work/
+.DS_Store
