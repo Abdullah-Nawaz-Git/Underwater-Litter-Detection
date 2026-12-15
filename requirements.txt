@@ -1,0 +1,11 @@
+# Python 3.12
+torch==2.8.0
+torchvision==0.23.0
+ultralytics==8.3.228
+numpy==2.5.5
+opencv-python==5.1.0.95
+Pillow==13.0.0
+PyYAML==6.0.4
+ImageHash==4.3.2
+pycocotools==2.0.11
+matplotlib==3.11.2
